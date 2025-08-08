@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My Portfolio</title>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Mozilla+Headline:wght@200..700&display=swap" rel="stylesheet">
+        
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Mozilla+Text:wght@200..700&display=swap" rel="stylesheet">
+
+        <link rel="stylesheet" href="style.css">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Bytesized&display=swap" rel="stylesheet">
+
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    </head>
+    <body>
+        <nav class="navbar">
+            <ul>
+                <li style="margin-right: auto;"><a>My Portfolio</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contactme">Contact me</a></li>
+            </ul>
+        </nav>
+
+        <div class="content-wrapper">
+            <div class="main-cont">
+                    <section id="projects">
+                        <h1 class="h1 hidden">My Projects</h1>
+                    </section>
+                    <h1 class="h1">My Projects</h1>
+                    <div class="card-cont">
+                        <div class="custom-card">
+                            <img src="curbside.png" class="custom-card-img" alt="...">
+                            <div class="custom-card-body">
+                                <h5 class="custom-card-title">Curbside</h5>
+                                <p class="custom-card-text">
+                                    Curbside is your all-in-one campus companion for quick food delivery and ride sharing, made just for students. Skip the lines, catch a ride, and stay on the move without leaving the app.
+                                </p>
+                                <a href="#" class="btn btn-primary learn-more" data-bs-toggle="modal" data-bs-target="#modal1">Learn More</a>
+                            </div>
+                        </div>
+                        <div class="custom-card">
+                            <img src="donutthumbnail.png" class="custom-card-img" alt="...">
+                            <div class="custom-card-body">
+                                <h5 class="custom-card-title">Donut</h5>
+                                <p class="custom-card-text">
+                                    My first 3D project using Blender — the iconic donut! made back in 2021 as a starting point into the world of 3D modeling.
+                                </p>
+                                <a href="#" class="btn btn-primary learn-more" data-bs-toggle="modal" data-bs-target="#modal2">Learn More</a>
+                            </div>
+                        </div>
+                        <div class="custom-card">
+                            <img src="speakuplogo.png" class="custom-card-img" alt="...">
+                            <div class="custom-card-body">
+                                <h5 class="custom-card-title">SpeakUp</h5>
+                                <p class="custom-card-text">
+                                SpeakUp is a safe, community-powered platform that lets you share concerns, report issues, and track progress — all in one place. Whether you go anonymous or put your name to it, SpeakUp makes sure your voice is heard and your feedback sparks real change.
+                                </p>
+                                <a href="#" class="btn btn-primary learn-more" data-bs-toggle="modal" data-bs-target="#modal3">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+                <br>
+                <br>
+                <hr>
+                <br>
+                <br>
+                <section id="contactme">
+                    <h1 class="h1">Contact me</h1>
+                </section>
+                    <div class="form-cont">
+                        <form class="contactme" id="contactmeform">
+                            <div class="mb-3">
+                                <label for="name" class="form-label">Name</label>
+                                <input type="text" class="form-control" id="name" aria-describedby="nameHelp" placeholder="Required" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Email</label>
+                                <input type="email" class="form-control" id="email" placeholder="Required" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="msg" class="form-label">Message</label>
+                                <textarea class="form-control" id="msg" rows="5" placeholder="Type your message here..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Submit</button>
+                        </form>
+                    </div>
+                <br>
+            </div>
+        </div>
+
+        <div class="footer">
+            <h1 class="signature">ollymt</h1>
+            <a href="https://github.com/ollymt" class="footerlink" target="_blank">github</a>
+            <a href="https://open.spotify.com/user/2cfevl384d09m037am3c1japr?si=2d570d01c94241c2" class="footerlink" target="_blank">spotify</a>
+            <br>
+            <p class="tiny">made with 💙 by justin guirre <br> watch superman legacy (not sponsored)</p>
+        </div>
+
+        <div class="modal fade" id="modal1" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="trues">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-body">
+                        <div class="img-cont">
+                            <img src="aboutcurbside.png" class="aboutcurbside">
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Dismiss</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="modal3" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="trues">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-body">
+                        <div class="img-cont">
+                            <img src="aboutspeakup.png" class="aboutcurbside">
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Dismiss</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="modal2" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="trues">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title">The Blender Donut Project</h5>
+                    </div>
+                    <div class="modal-body">
+                        <div class="img-cont">
+                            <img src="donutthumbnail.png" style="width: 100%; height: auto; border-radius: 6px;">
+                            <br>
+                            <br>
+                            <p>Back in 2022, I took on the famous Blender Guru "Donut Tutorial" as my intro to 3D modeling. It started as a fun experiment but turned into a deep hands-on learning experience that taught me a lot about Blender’s workflow and creative pipeline. Here’s how it went down step-by-step:</p>
+                            <br>
+                            <h5>🧱 Mesh Modeling – Creating the Donut Base</h5>
+                            <p>I started with a simple <i>torus</i> mesh to form the base shape of the donut. Then I went into edit mode and began adjusting the geometry — scaling, rotating, and tweaking vertices to give it a slightly uneven, hand-made look. This was my first real intro to Blender’s modeling tools like loop cuts, extrusions, and proportional editing. Learning how to manipulate topology laid the groundwork for everything else.</p>
+                            <h5>♠️ Subdivision Surface Modifier – Smoothing it Out</h5>
+                            <p>To give the donut a smooth, realistic appearance, I added a <i>Subdivision Surface</i> modifier. This increased the mesh's detail without manually adding more geometry. I learned how modifiers are non-destructive — meaning I could fine-tune the shape underneath while still getting that soft, rounded surface. Playing with levels of subdivision helped me find a balance between performance and visual quality.</p>
+                            <h5>🗿 Sculpting – Adding Natural Imperfections</h5>
+                            <p>Once the basic shape was in place, I switched to <i>Sculpt Mode</i> to make the donut feel more organic. I used brushes like Grab, Smooth, and Inflate to add subtle imperfections, simulating the way real dough would puff and sag. This step taught me how much small changes in surface detail can elevate realism. It also gave me a feel for Blender’s pressure sensitivity tools and the importance of working with good mesh topology.</p>
+                            <h5>🍩 Modeling the Icing – Layered Detail</h5>
+                            <p>The icing was modeled as a separate mesh, starting from a duplicate of the top half of the donut. I used <i>proportional editing</i> to make the icing drape unevenly, mimicking how it would naturally settle and drip. Then I used a <i>Boolean modifier</i> to clean up the intersections between the icing and donut. This was one of the first times I saw how multiple modeling techniques can be combined to build complex shapes that look believable.</p>
+                            <h5>✏️ Shading & Materials – Making it Look Tasty</h5>
+                            <p>Using Blender’s <i>Shader Editor</i>, I created custom materials for both the donut and icing. I played with nodes like <i>Diffuse BSDF, Glossy BSDF</i>, and <i>Mix Shader</i> to get the right combination of softness and shininess. I also added bump maps using procedural textures (like noise and displacement) to simulate the rough texture of fried dough and the glossy smoothness of icing. This step was a crash course in how shaders work — and it made the model go from “eh” to edible.</p>
+                            <h5>💡 Lighting – Setting the Mood</h5>
+                            <p>I set up a basic <i>three-point lighting</i> system: a key light, fill light, and back light. I learned how to control shadows and highlights to add depth and mood. Using area lights and adjusting their color temperature made a big difference in realism. I also experimented with HDRI environments to test reflections and lighting consistency. Lighting made me realize how crucial it is for storytelling and presentation in 3D scenes.</p>
+                            <h5>📸 Camera Setup – Framing the Final Shot</h5>
+                            <p>I placed and adjusted a camera to get the right angle, then used depth of field to blur the background slightly and bring focus to the donut. I played with focal length to avoid weird distortions and give the shot a more natural feel. It was my first time using the camera like a cinematographer instead of just a viewport, and it really brought the whole scene together.</p>
+                            <h5>🖨️ Rendering – Bringing It All to Life</h5>
+                            <p>For the final step, I rendered the scene using <i>Cycles</i> with a moderate sample count to balance quality and render time. I explored how sampling, denoising, and light paths affect the final output. Seeing the finished image come together after days of work was 🔥. It was one of those “oh wait I actually made that?” moments.</p>
+                            <br>
+                            <h5>🪞 Reflection:</h5>
+                            <p>This donut project was way more than just following a tutorial. It taught me how to think in 3D, how to break down real-world objects into shapes and textures, and how to use Blender’s toolset to build something from scratch. It was my gateway into the world of digital art — and yeah, I’m still proud of it.</p>
+                            <br>
+                            <h5>🎆 Gallery</h5>
+                            <div class="gallery">
+                                <img src="1strender.png">
+                                <img src="2ndrender.png">
+                                <img src="4thrender.png">
+                                <img src="5thrender.png">
+                                <video src="blender animation.mov" autoplay loop muted></video>
+                            </div>
+                            <br>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Dismiss</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+        <script src="script.js"></script>
+    </body>
+</html>

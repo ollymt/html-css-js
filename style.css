@@ -1,0 +1,278 @@
+:root {
+    --accent: #2e86c9;
+    --btn-text: #ffffff;
+    --body-color: #555555;
+
+    --footer: #2e86c9;
+    --footer-text: #ffffff;
+
+    --nav-bg: rgba(245, 245, 245, .75);
+    --nav-border: #cccccc;
+    --nav-bg-li-hover: #dddddd;
+
+    --background-1: #f5f5f5;
+
+    --card-bg: #ffffff;
+    --card-border: #dddddd;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.title {
+    font-family: "Mozilla Headline", sans-serif;
+    font-weight: 500;
+    font-size: x-large;
+}
+
+body {
+    font-family: "Mozilla Text", sans-serif;
+    margin: 0 !important;
+    color: var(--body-color);
+    background-color: var(--background-1) !important;
+    top: 40px;
+}
+
+.navbar {
+  height: 40px;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 40px;
+    border-bottom: 1px dashed var(--nav-border);
+
+    background-color: var(--nav-bg);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+
+    top: 0;
+
+    content: "";
+    display: flex;
+    clear: both;
+
+    align-items: center;
+
+    position: fixed;
+
+    justify-content: right;
+    z-index: 1000;
+}
+
+nav ul li {
+    float: left;
+}
+
+nav ul li a {
+    display: block;
+    padding: 8px 16px;
+    height: auto;
+    color: var(--body-color);
+    text-decoration-line: none;
+}
+
+nav ul li a.active:hover {
+    text-decoration-line: underline;
+    color: var(--body-color);
+    font-weight: 900;
+    font-size: 20px;
+    transition: ease 0.2s;
+}
+
+nav ul li a:hover {
+    background-color: var(--nav-bg-li-hover);
+    transition: ease 0.2s;
+}
+
+.content-wrapper {
+    display: flex;
+    justify-content: center; /* centers .main-cont horizontally */
+    align-items: flex-start; /* keep it top-aligned vertically */
+    height: 100%;
+    width: 100vw;
+
+    overflow-x: hidden;
+}
+
+.main-cont {
+    background-color: var(--background-1);
+    width: 800px; /* or whatever width u want */
+    height: 100%;
+    overflow-y: scroll;
+}
+
+.custom-card {
+  display: flex;
+  align-items: flex-start;
+  width: 99%;
+  border: 1px solid var(--card-border);
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: var(--card-bg);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  margin: 8px;
+
+  justify-self: center;
+}
+
+.custom-card-img {
+  height: 150px;
+  width: auto;
+  object-fit: cover;
+  flex-shrink: 0;
+  align-self: center;
+  margin-left: 6px;
+  border-radius: 6px;
+}
+
+.custom-card-body {
+  padding: 16px;
+  flex: 1;
+}
+
+.custom-card-title {
+  margin-top: 0;
+  margin-bottom: 8px;
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.custom-card-text {
+  margin-bottom: 16px;
+  color: var(--body-color);
+}
+
+.btn-primary {
+    background-color: var(--accent) !important;
+    color: var(--btn-text) !important;
+    width: 100%;
+    font-weight: 600 !important;
+    border: none !important;
+
+    margin: 0 !important;
+}
+
+.btn-primary:hover {
+    background-color: #555555 !important;
+    color: #ffffff !important;
+    transition: ease 0.2s !important;
+}
+
+.img-cont {
+    width: 100%;
+    height: 100%;
+    border-radius: 6px;
+
+    overflow: auto;
+}
+
+.modal-dialog {
+  max-width: 90vw !important;
+  height: 90vh !important; /* fixed height for whole modal */
+}
+
+.modal-content {
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+
+  border-radius: 16px !important;
+  border: none !important;
+}
+
+.modal-title {
+  justify-items: center !important;
+}
+
+.modal-header {
+  padding: 6px 12px 0px 12px !important;
+  background-color: var(--background-1) !important;
+  border: none !important;
+}
+
+.modal-footer {
+  flex-shrink: 0; /* don't let them shrink */
+  background-color: var(--background-1) !important; /* optional: just to visually separate */
+  padding: 5px 10px 10px 10px !important;
+
+  border: none !important;
+}
+
+.modal-body {
+  flex-grow: 1;
+  overflow-y: auto;
+  padding: 10px 10px 5px 10px !important;
+  background-color: var(--background-1);
+}
+
+.aboutcurbside {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.h1 {
+  justify-self: center !important;
+}
+
+.gallery {
+  display: flex;
+  overflow-y: scroll;
+  overflow-x: auto;
+}
+
+.gallery * {
+  height: 200px;
+  width: auto;
+  border-radius: 6px;
+  margin-right: 6px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.form-cont {
+  padding: 6px !important;
+}
+
+.footer {
+  background-color: var(--footer);
+  color: var(--footer-text);
+  width: 100vw;
+  height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.signature {
+  font-family: "Bytesized", sans-serif;
+  font-size: 60px;
+  user-select: none;
+}
+
+.footerlink {
+  color: var(--footer-text);
+}
+
+.h1.hidden {
+  opacity: 0;
+  user-select: none;
+}
+
+.tiny {
+  font-size: 10px;
+  opacity: 0.5;
+  user-select: none;
+
+  text-align: center;
+}
+
+#resetbttn {
+  user-select: auto !important;
+}
